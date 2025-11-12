@@ -1,0 +1,335 @@
+body { 
+  font-family: 'Poppins', sans-serif; 
+  background: #f9f9f9; 
+  color: #333; 
+  margin: 0; 
+  padding: 0; 
+}
+
+/* 🌿 Encabezado */ 
+header { 
+  text-align: center; 
+  padding: 30px; 
+  background: linear-gradient(135deg, #a0e3ff, #c8f7dc); 
+  border-bottom: 3px solid #6dd5fa; 
+}
+
+.logo { 
+  width: 100px; 
+  height: auto; 
+  margin-bottom: 10px; 
+}
+
+h1 { 
+  margin: 10px 0; 
+  font-size: 1.8em; 
+}
+
+/* 🌱 Cuerpo principal */ 
+main { 
+  padding: 20px; 
+  max-width: 800px; 
+  margin: auto; 
+}
+
+section { 
+  background: white; 
+  border-radius: 20px; 
+  padding: 20px; 
+  margin-bottom: 20px; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+/* 📷 Subir imágenes */ 
+input[type="file"] { 
+  display: none; 
+}
+
+label[for="fotoInput"] { 
+  display: inline-block; 
+  background-color: #00b4d8; 
+  color: white; 
+  padding: 10px 20px; 
+  border-radius: 10px; 
+  cursor: pointer; 
+  transition: background 0.3s; 
+  font-weight: 500; 
+}
+
+label[for="fotoInput"]:hover { 
+  background-color: #0077b6; 
+}
+
+/* 🖼️ Galería de imágenes */ 
+#galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#galeria .img-container {
+  position: relative;
+  width: 120px;   /* Ajusta el tamaño de la miniatura */
+  height: 120px;  /* Mantiene proporción cuadrada */
+}
+
+#galeria .img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+#galeria .borrar-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  display: none;
+  cursor: pointer;
+}
+
+#galeria .img-container:hover .borrar-btn {
+  display: block;
+}
+
+
+/* 🗑️ Botón eliminar imagen */ 
+.eliminar { 
+  position: absolute; 
+  top: 8px; 
+  right: 8px; 
+  background: rgba(255, 0, 0, 0.8); 
+  color: white; 
+  border: none; 
+  border-radius: 50%; 
+  width: 28px; 
+  height: 28px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-size: 16px; 
+  cursor: pointer; 
+  opacity: 0; 
+  transition: opacity 0.3s; 
+}
+
+.imagen-container:hover .eliminar { 
+  opacity: 1; 
+}
+
+/* 🌿 Lista de cuidados */ 
+.cuidados ul { 
+  list-style: none; 
+  padding: 0; 
+}
+
+.cuidados li { 
+  background: #e8f8ff; 
+  border-radius: 10px; 
+  margin: 8px 0; 
+  padding: 10px; 
+  display: flex; 
+  align-items: center; 
+  transition: background 0.3s; 
+}
+
+.cuidados li:hover { 
+  background: #d0f2ff; 
+}
+
+/* 📝 Notas */ 
+.notas textarea { 
+  width: 100%; 
+  height: 100px; 
+  border: 2px solid #a0e3ff; 
+  border-radius: 12px; 
+  padding: 10px; 
+  font-family: 'Poppins', sans-serif; 
+  font-size: 1em; 
+  resize: none; 
+  transition: border-color 0.3s; 
+}
+
+.notas textarea:focus { 
+  outline: none; 
+  border-color: #00b4d8; 
+}
+
+.botones { 
+  display: flex; 
+  gap: 10px; 
+  margin-top: 10px; 
+}
+
+.botones button { 
+  flex: 1; 
+  padding: 10px; 
+  border: none; 
+  border-radius: 10px; 
+  background-color: #00b4d8; 
+  color: white; 
+  cursor: pointer; 
+  font-weight: 500; 
+  transition: background 0.3s; 
+}
+
+.botones button:hover { 
+  background-color: #0077b6; 
+}
+
+/* 💧 Calendario de riego */ 
+.calendario { 
+  text-align: center; 
+}
+
+#dias { 
+  display: grid; 
+  grid-template-columns: repeat(7, 1fr); 
+  gap: 8px; 
+  margin-top: 10px; 
+}
+
+#dias div { 
+  background: #e3f7ff; 
+  border-radius: 10px; 
+  padding: 10px 0; 
+  cursor: pointer; 
+  transition: background 0.3s; 
+}
+
+#dias div.regado { 
+  background: #00bcd4; /* celeste */
+}
+
+#dias div:hover { 
+  background: #b2f0ff; 
+}
+
+/* ⚙️ Footer */ 
+footer { 
+  text-align: center; 
+  padding: 20px; 
+  font-size: 0.9em; 
+  background: #e8f8ff; 
+  border-top: 2px solid #a0e3ff; 
+}
+
+.redes a { 
+  color: #0077b6; 
+  text-decoration: none; 
+}
+
+.redes a:hover { 
+  text-decoration: underline; 
+}
+
+/* 💧 Gotas del calendario (SVG interactivas) */
+#dias {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  justify-items: center;
+  margin-top: 10px;
+}
+
+.gota {
+  width: 28px;
+  height: 28px;
+  background-color: #4a4a4a; /* gris más oscuro y visible */
+  mask: url('https://api.iconify.design/lucide/droplet.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/lucide/droplet.svg') no-repeat center / contain;
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.gota:hover {
+  transform: scale(1.1);
+}
+
+.gota.regado {
+  background-color: #00bfff; /* celeste brillante */
+  transform: scale(1.2);
+}
+
+/* ---- estilos para calendario dinámico ---- */
+.calendario-titulo {
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+
+.dias-semana {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.cab-dia {
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #0077b6;
+}
+
+.mes-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+/* celda de dia */
+.dia-cell {
+  min-height: 60px;
+  background: #f7fdff;
+  border-radius: 10px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+/* celdas vacias (para el offset inicial) */
+.dia-cell.empty {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* numero del dia */
+.day-number {
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 600;
+}
+
+/* gota (icono con mask) */
+.water-drop {
+  width: 28px;
+  height: 28px;
+  background-color: #4a4a4a; /* gris más oscuro y visible */
+  mask: url('https://api.iconify.design/lucide/droplet.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/lucide/droplet.svg') no-repeat center / contain;
+  cursor: pointer;
+  transition: transform 0.18s, background-color 0.18s;
+}
+
+.water-drop:hover {
+  transform: scale(1.08);
+}
+
+.water-drop.active {
+  background-color: #00bfff; /* celeste activo */
+  transform: scale(1.12);
+}
+
+
+

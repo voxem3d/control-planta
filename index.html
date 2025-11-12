@@ -1,0 +1,67 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control de Planta | Voxem 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Logo Voxem 3D" class="logo">
+    <h1>Lleva el control de tu planta con Voxem 3D</h1>
+    <p>Organiza el riego, las notas y el crecimiento de tus plantas con estilo.</p>
+  </header>
+
+  <main>
+    <!-- 📸 Sección de Crecimiento -->
+    <section class="crecimiento">
+      <h2>📸 Crecimiento de tu planta</h2>
+      <p>Sube una foto de tu planta cada mes para ver su progreso.</p>
+      <label for="fotoInput" class="boton-archivo">Seleccionar imagen</label>
+      <input type="file" id="fotoInput" accept="image/*">
+      <div id="galeria"></div>
+    </section>
+
+    <!-- 🌿 Sección de Cuidados -->
+    <section class="cuidados">
+      <h2>🌿 Cuidados y recordatorios</h2>
+      <ul id="listaCuidados">
+        <li><input type="checkbox"> Asegúrate de que la tierra esté en buen estado</li>
+        <li><input type="checkbox"> Revisa que reciba suficiente luz solar</li>
+        <li><input type="checkbox"> Controla la humedad del ambiente</li>
+        <li><input type="checkbox"> Limpia las hojas del polvo</li>
+      </ul>
+    </section>
+
+    <!-- 📝 Sección de Notas -->
+    <section class="notas">
+      <h2>Notas</h2>
+      <textarea id="nota" placeholder="Escribe algo sobre tu planta..."></textarea>
+      <section class="notas">
+
+    </section>
+
+    <!-- 💧 Calendario de Riego -->
+    <section class="calendario">
+      <h2>Calendario de riego 💧</h2>
+      <div id="calendario-container"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Hecho con impresión 3D por Voxem 3D 🌱</p>
+    <div class="redes">
+      <a href="https://www.instagram.com/voxem3d" target="_blank">Instagram</a> |
+      <a href="https://www.facebook.com/profile.php?id=61568406610392&locale=es_LA" target="_blank">Facebook</a> |
+      <a href="https://wa.me/50237823458" target="_blank">WhatsApp</a> |
+      <a href="https://www.tiktok.com/@voxem.3d" target="_blank">TikTok</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
